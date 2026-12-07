@@ -1,4 +1,6 @@
-﻿# Rickhouse for Windows
+# Rickhouse for Windows
+
+**[Download the latest version](https://github.com/itsabeardance/rickhouse-windows/releases/latest)** (no GitHub account or sign-in needed).
 
 Downloads and release notes for **Rickhouse**, a private, no-ads mail app for Windows. This repository holds only the finished downloads (see **Releases**); it is not the source code.
 
