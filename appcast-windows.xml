@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Rickhouse Mail for Windows</title>
+    <description>Most recent changes with links to updates</description>
+    <language>en</language>
+    <item>
+      <title>Rickhouse Mail for Windows 0.1.17</title>
+      <pubDate>Mon, 07 Dec 2026 08:41:18 -05:00</pubDate>
+      <sparkle:version>0.1.17</sparkle:version>
+      <sparkle:shortVersionString>0.1.17</sparkle:shortVersionString>
+      <enclosure url="https://github.com/itsabeardance/rickhouse-windows/releases/download/v0.1.17/Rickhouse-0.1.17-Setup.exe" sparkle:version="0.1.17" sparkle:shortVersionString="0.1.17" length="50396807" sparkle:os="windows" type="application/x-msdos-program" sparkle:criticalUpdate="false" sparkle:edSignature="tRBkPDTj4cO6+W2KyjCPd4wc+BLAZQjr6BWOGVLqnt3GQc6rvGSx88AR8kufM93Qu7mgNvnt3ERYX2x9yl3pCQ==" />
+    </item>
+  </channel>
+</rss>
