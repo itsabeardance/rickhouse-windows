@@ -5,11 +5,18 @@
     <description>Most recent changes with links to updates</description>
     <language>en</language>
     <item>
+      <title>Rickhouse Mail for Windows 0.1.19</title>
+      <pubDate>Fri, 11 Dec 2026 07:38:36 -05:00</pubDate>
+      <sparkle:version>0.1.19</sparkle:version>
+      <sparkle:shortVersionString>0.1.19</sparkle:shortVersionString>
+      <enclosure url="https://github.com/itsabeardance/rickhouse-windows/releases/download/v0.1.19/Rickhouse-0.1.19-Setup.exe" sparkle:version="0.1.19" sparkle:shortVersionString="0.1.19" length="50399277" sparkle:os="windows" type="application/x-msdos-program" sparkle:criticalUpdate="false" sparkle:edSignature="YDysBiXrlfSNAAMPDkORuYNKk3nI+vdu1IszR4i7v7H39jVDvlfsqca4LR8HqwcrJ0LncDt3kKC7mdnDTjntDg==" />
+    </item>
+    <item>
       <title>Rickhouse Mail for Windows 0.1.18</title>
       <pubDate>Fri, 11 Dec 2026 06:48:19 -05:00</pubDate>
       <sparkle:version>0.1.18</sparkle:version>
       <sparkle:shortVersionString>0.1.18</sparkle:shortVersionString>
-      <enclosure url="https://github.com/itsabeardance/rickhouse-windows/releases/download/v0.1.18/Rickhouse-0.1.18-Setup.exe" sparkle:version="0.1.18" sparkle:shortVersionString="0.1.18" length="50404005" sparkle:os="windows" type="application/x-msdos-program" sparkle:criticalUpdate="false" sparkle:edSignature="P5jkK6ZOQ/6xD/mhYZtAND7yszlvbAGpulB5Vxb1CyXcAC1p6Kzsq+nh9n/nouI+BH8zt+K5M+d1ZPAkeLLCAA==" />
+      <enclosure url="https://github.com/itsabeardance/rickhouse-windows/releases/download/v0.1.18/Rickhouse-0.1.18-Setup.exe" sparkle:version="0.1.18" sparkle:shortVersionString="0.1.18" length="50404005" sparkle:os="windows" type="application/octet-stream" sparkle:criticalUpdate="false" sparkle:edSignature="P5jkK6ZOQ/6xD/mhYZtAND7yszlvbAGpulB5Vxb1CyXcAC1p6Kzsq+nh9n/nouI+BH8zt+K5M+d1ZPAkeLLCAA==" />
     </item>
     <item>
       <title>Rickhouse Mail for Windows 0.1.17</title>
